@@ -6,6 +6,7 @@ name = "sagar"
 age = 20
 
 
-print("amar name:", name)
-print("amar boyas:", age)
+print("my name:", name)
+print("my age:", age)
 
+print("you don't know, who i am")
