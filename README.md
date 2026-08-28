@@ -6,4 +6,4 @@ Tracking my Python and AI learning journey here.
 -python basics: print(), variables and data types , input and type casting, f-string arthmetic and comparsion operrtors, escape sequenes
 
 ## Day 2
--conditionals (if-else,elif,nested if,ternary,in/not in )
+-conditionals (if-else,elif,nested if,and,or,not,chained comparison,truthy and falsy values,ternary,in/not in )
