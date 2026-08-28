@@ -34,7 +34,9 @@ is_learning = input("are you learning python? (yes/no): ")
 num1 = int(input("enter first number: "))
 num2 = int(input("enter second number: "))
 total = num1 + num2
-print(f"the sum of {num1} and {num2} is {total}")
+print(f"the sum of {num1} and {num2} is {total}")   #fstring formatting
+
+#operators in python
 
 a = 10
 b = 5
@@ -46,6 +48,8 @@ print(f"{a} % {b} = {a%b}")
 print(f"{a} > {b} = {a>b}")
 print(f"{a} < {b} = {a<b}")
 print(f"{a} == {b} = {a==b}")
+
+#escape sequences in python
 
 print("hello\nworld")
 print("hello\tworld")
